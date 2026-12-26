@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consulta de pedidos · Sesión 16</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+  <main>
+    <header><span class="brand">PEDIDOS<span class="dot">.</span></span><span class="badge" id="salud">Comprobando servicio…</span></header>
+    <section class="intro"><p class="eyebrow">SESIÓN 16 / CLOUD DEPLOYMENT</p><h1>Tu pedido,<br>en un vistazo.</h1><p class="subtitle">Consulta el estado de un envío con su número de pedido.</p></section>
+    <section class="card">
+      <form id="consulta"><label for="numero">Número de pedido</label><div class="field"><input id="numero" name="numero" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" value="1234" required aria-describedby="ayuda"><button type="submit" id="consultar">Consultar pedido <span aria-hidden="true">↗</span></button></div><p id="ayuda" class="hint">Datos de demostración. Prueba con <button type="button" class="example" data-numero="1234">1234</button> o <button type="button" class="example" data-numero="5678">5678</button>.</p></form>
+      <div id="resultado" role="status" aria-live="polite"><p class="empty">El estado del pedido aparecerá aquí.</p></div>
+    </section>
+    <footer><span>Python + Docker · Práctica de despliegue</span><a href="/salud">Comprobar salud del servicio ↗</a></footer>
+    <p class="address" id="direccion"></p>
+  </main>
+</body>
+</html>

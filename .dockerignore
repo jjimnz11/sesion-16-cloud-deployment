@@ -1,0 +1,8 @@
+**
+!app.py
+!gunicorn.conf.py
+!requirements.txt
+!templates/
+!templates/**
+!static/
+!static/**

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: sesion16-pedidos
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /salud
+    autoDeployTrigger: off
+    envVars:
+      - key: PORT
+        value: 10000
