@@ -1,0 +1,77 @@
+{
+  "fecha_utc": "2026-12-26T22:09:37Z",
+  "entorno": "Docker local linux/amd64",
+  "pruebas": [
+    {
+      "ruta": "/",
+      "estado_http": 200,
+      "correcto": true,
+      "respuesta": "Contenido recibido"
+    },
+    {
+      "ruta": "/salud",
+      "estado_http": 200,
+      "correcto": true,
+      "respuesta": {
+        "aplicacion": "Consulta de pedidos",
+        "estado": "ok",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "ruta": "/api/pedidos/1234",
+      "estado_http": 200,
+      "correcto": true,
+      "respuesta": {
+        "estado": "Enviado",
+        "importe_eur": 49.9,
+        "llegada": "Jueves",
+        "numero": "1234",
+        "transportista": "SEUR"
+      }
+    },
+    {
+      "ruta": "/api/pedidos/5678",
+      "estado_http": 200,
+      "correcto": true,
+      "respuesta": {
+        "estado": "En preparación",
+        "importe_eur": 120.0,
+        "llegada": "La próxima semana",
+        "numero": "5678",
+        "transportista": "Pendiente"
+      }
+    },
+    {
+      "ruta": "/api/pedidos/9999",
+      "estado_http": 404,
+      "correcto": true,
+      "respuesta": {
+        "error": "No he encontrado ese pedido. Prueba con 1234 o 5678."
+      }
+    },
+    {
+      "ruta": "/api/pedidos/abc",
+      "estado_http": 400,
+      "correcto": true,
+      "respuesta": {
+        "error": "El número de pedido debe tener 4 cifras."
+      }
+    },
+    {
+      "ruta": "/static/app.js",
+      "estado_http": 200,
+      "correcto": true,
+      "respuesta": "Contenido recibido"
+    },
+    {
+      "ruta": "/static/style.css",
+      "estado_http": 200,
+      "correcto": true,
+      "respuesta": "Contenido recibido"
+    }
+  ],
+  "imagen": "sha256:7116c85e7e54331509a75c4ee6fee20d0087c5c153ba537c1815b8d3044ece18",
+  "uid": "10001",
+  "healthcheck": "healthy"
+}

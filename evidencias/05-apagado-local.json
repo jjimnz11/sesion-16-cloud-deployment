@@ -1,0 +1,8 @@
+{
+  "contenedor": "sesion16-pedidos-verificacion",
+  "Running": false,
+  "Status": "exited",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-26T22:09:51.150434388Z",
+  "alcance": "Solo el contenedor local de esta práctica. No acredita un despliegue online."
+}

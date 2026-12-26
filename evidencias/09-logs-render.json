@@ -1,0 +1,855 @@
+{
+  "hasMore": false,
+  "logs": [
+    {
+      "id": "dco3nusipgvc73e75f1g",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "\u001b[0;34m\u001b[1m==> \u001b[0m\u001b[1mDeploying...\u001b[0m",
+      "timestamp": "2026-12-26T22:12:04.762073642Z"
+    },
+    {
+      "id": "dco3nusipgvc73e75f10",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "\u001b[0;34m\u001b[1m==> \u001b[0m\u001b[1mSetting WEB_CONCURRENCY=1 by default, based on available CPUs in the instance\u001b[0m",
+      "timestamp": "2026-12-26T22:12:04.948707656Z"
+    },
+    {
+      "id": "fade9c13-b66e-44b1-9c68-37207ab35c3f",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "[2026-12-26 22:12:10 +0000] [1] [INFO] Starting gunicorn 23.0.0",
+      "timestamp": "2026-12-26T22:12:10.578955061Z"
+    },
+    {
+      "id": "322d4037-302a-4ebe-9e1a-784d454c6b8f",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "[2026-12-26 22:12:10 +0000] [1] [INFO] Listening at: http://0.0.0.0:10000 (1)",
+      "timestamp": "2026-12-26T22:12:10.579377473Z"
+    },
+    {
+      "id": "80f164a2-83bc-46fa-8e79-ca00de79f87e",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "[2026-12-26 22:12:10 +0000] [1] [INFO] Using worker: gthread",
+      "timestamp": "2026-12-26T22:12:10.579394914Z"
+    },
+    {
+      "id": "22d9d87a-a019-4c23-8bfa-1dce4a9cb12e",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "[2026-12-26 22:12:10 +0000] [7] [INFO] Booting worker with pid: 7",
+      "timestamp": "2026-12-26T22:12:10.664748751Z"
+    },
+    {
+      "id": "d077397c-56c5-455e-a16e-0b84cd1b2b11",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "[2026-12-26 22:12:10 +0000] [8] [INFO] Booting worker with pid: 8",
+      "timestamp": "2026-12-26T22:12:10.766085214Z"
+    },
+    {
+      "id": "e77a2102-ab40-4af8-b33f-0af5856de686",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"dca5a6b3-3fe5-4884-a9b3-d1a6ab6b8a7f\", \"method\": \"HEAD\", \"endpoint\": \"inicio\", \"status\": 200, \"duration_ms\": 90.72}",
+      "timestamp": "2026-12-26T22:12:13.768972202Z"
+    },
+    {
+      "id": "e063e9c1-86de-4aec-b5cb-6a5e0c5f620d",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"a72971d8-292e-424f-9adb-1c74a03df2fa\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.23}",
+      "timestamp": "2026-12-26T22:12:14.828131707Z"
+    },
+    {
+      "id": "35b6ba1f-38e4-4b56-a9de-2a6381e94e13",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"68a492f1-966e-4acf-863b-2c8ccbe4ff99\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.24}",
+      "timestamp": "2026-12-26T22:12:15.790879181Z"
+    },
+    {
+      "id": "dco3nusipgvc73e75f0g",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "\u001b[0;32m\u001b[1m==> \u001b[0m\u001b[1mYour service is live 🎉\u001b[0m",
+      "timestamp": "2026-12-26T22:12:16.603333084Z"
+    },
+    {
+      "id": "1b37dcdf-da91-4e08-95b5-3a20028cd264",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"838f4ca6-7184-49e5-8c8b-14c2a6f3d96e\", \"method\": \"GET\", \"endpoint\": \"inicio\", \"status\": 200, \"duration_ms\": 3.64}",
+      "timestamp": "2026-12-26T22:12:16.717142144Z"
+    },
+    {
+      "id": "dco3nusipgvc73e75f00",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "\u001b[0;32m\u001b[1m==> \u001b[0m\u001b[1m\u001b[0m",
+      "timestamp": "2026-12-26T22:12:16.796644595Z"
+    },
+    {
+      "id": "014136df-36bf-43da-8b34-76b8c2637b96",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"c2deae49-1143-4445-a89f-f098a46c18e7\", \"method\": \"HEAD\", \"endpoint\": \"inicio\", \"status\": 200, \"duration_ms\": 0.29}",
+      "timestamp": "2026-12-26T22:12:16.803311352Z"
+    },
+    {
+      "id": "dco3nusipgvc73e75evg",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "\u001b[0;32m\u001b[1m==> \u001b[0m\u001b[1m///////////////////////////////////////////////////////////\u001b[0m",
+      "timestamp": "2026-12-26T22:12:16.803920329Z"
+    },
+    {
+      "id": "dco3nusipgvc73e75ev0",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "\u001b[0;32m\u001b[1m==> \u001b[0m\u001b[1m\u001b[0m",
+      "timestamp": "2026-12-26T22:12:16.816212132Z"
+    },
+    {
+      "id": "dco3nusipgvc73e75eug",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "\u001b[0;32m\u001b[1m==> \u001b[0m\u001b[1mAvailable at your primary URL https://sesion16-pedidos-jjimnz11.onrender.com\u001b[0m",
+      "timestamp": "2026-12-26T22:12:16.819609033Z"
+    },
+    {
+      "id": "dco3nusipgvc73e75eu0",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "\u001b[0;32m\u001b[1m==> \u001b[0m\u001b[1m\u001b[0m",
+      "timestamp": "2026-12-26T22:12:16.822445231Z"
+    },
+    {
+      "id": "dco3nusipgvc73e75etg",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "\u001b[0;32m\u001b[1m==> \u001b[0m\u001b[1m///////////////////////////////////////////////////////////\u001b[0m",
+      "timestamp": "2026-12-26T22:12:16.828312911Z"
+    },
+    {
+      "id": "e53e416a-cc01-47ea-ac82-df0208f05df7",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"9bf831d2-bb50-4019-888f-fcdffdbe1af2\", \"method\": \"GET\", \"endpoint\": null, \"status\": 404, \"duration_ms\": 0.2}",
+      "timestamp": "2026-12-26T22:12:16.832092323Z"
+    },
+    {
+      "id": "e06fc576-20df-4fbf-aa28-9f02f60ee906",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"451f7e66-7bc6-47a9-8fb7-68b75d015b41\", \"method\": \"GET\", \"endpoint\": \"inicio\", \"status\": 200, \"duration_ms\": 0.28}",
+      "timestamp": "2026-12-26T22:12:16.875846852Z"
+    },
+    {
+      "id": "95dcb304-284d-4dad-8ad7-14b00a2a11b3",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"c5bf0a07-1ed6-4fa1-974e-3331612e108d\", \"method\": \"GET\", \"endpoint\": \"static\", \"status\": 200, \"duration_ms\": 1.02}",
+      "timestamp": "2026-12-26T22:12:16.976868601Z"
+    },
+    {
+      "id": "f6a6f013-0754-49ca-99e5-1ea20549746f",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"6b4f600b-92d6-4bb5-b427-a52248bdce0a\", \"method\": \"GET\", \"endpoint\": \"static\", \"status\": 200, \"duration_ms\": 0.62}",
+      "timestamp": "2026-12-26T22:12:17.081895831Z"
+    },
+    {
+      "id": "08af820b-d052-4b7e-8660-32d2b9d5103c",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"dd42b671-6df4-44ef-8c83-2601aac40730\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.13}",
+      "timestamp": "2026-12-26T22:12:17.146709839Z"
+    },
+    {
+      "id": "e95cf037-cad2-4a2a-8728-5f40784e7bae",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"76d8bef1-089a-4e05-919c-33249cb162a6\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.17}",
+      "timestamp": "2026-12-26T22:12:20.792646376Z"
+    },
+    {
+      "id": "00d1931b-f0c9-44bb-ad32-170ed13b8dd1",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"0ee4d04b-183c-4ffa-b8e3-6e1a0bf985da\", \"method\": \"GET\", \"endpoint\": \"inicio\", \"status\": 200, \"duration_ms\": 0.26}",
+      "timestamp": "2026-12-26T22:12:24.301796921Z"
+    },
+    {
+      "id": "62ab1915-23ea-4de1-a336-13abf7dea690",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"e2f40ef6-63ff-43e7-844c-c97f2d60abaa\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.15}",
+      "timestamp": "2026-12-26T22:12:24.579003433Z"
+    },
+    {
+      "id": "2bb93bea-e989-41a2-ab70-27d6d21bf551",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"9532735b-52ba-4790-bf29-15b463ba9cee\", \"method\": \"GET\", \"endpoint\": \"consultar_pedido\", \"status\": 200, \"duration_ms\": 0.22}",
+      "timestamp": "2026-12-26T22:12:24.701231415Z"
+    },
+    {
+      "id": "b1a45746-84a6-4049-a6af-cb480cbb6eca",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"d633726d-3515-42ad-8577-91639eb1b46d\", \"method\": \"GET\", \"endpoint\": \"consultar_pedido\", \"status\": 200, \"duration_ms\": 0.18}",
+      "timestamp": "2026-12-26T22:12:25.046788279Z"
+    },
+    {
+      "id": "2ea4ff45-d375-4153-959a-72048661672c",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"f0b686a6-2c51-4fa1-9d3e-a4f08c5f4b0b\", \"method\": \"GET\", \"endpoint\": \"consultar_pedido\", \"status\": 404, \"duration_ms\": 0.16}",
+      "timestamp": "2026-12-26T22:12:25.169819481Z"
+    },
+    {
+      "id": "f721a771-46a6-4e0e-9e01-14c297dfd118",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"14ebcd68-0077-42c9-9ad3-52b1018c8314\", \"method\": \"GET\", \"endpoint\": \"consultar_pedido\", \"status\": 400, \"duration_ms\": 0.18}",
+      "timestamp": "2026-12-26T22:12:25.275221025Z"
+    },
+    {
+      "id": "f0046ab0-28c8-48fa-b037-628c5b01c572",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"8cc54c2a-1aa1-4c3e-a32c-7565d508a4d2\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.15}",
+      "timestamp": "2026-12-26T22:12:25.791080234Z"
+    },
+    {
+      "id": "dd16fef9-5d05-4334-a49c-19b198faeb05",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"6c58cdd3-68bd-410f-a874-19cc7d9e9e88\", \"method\": \"GET\", \"endpoint\": \"consultar_pedido\", \"status\": 200, \"duration_ms\": 0.17}",
+      "timestamp": "2026-12-26T22:12:26.554700637Z"
+    },
+    {
+      "id": "2ae483a0-da37-469f-b177-b180c26d8382",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"b9e075af-d62f-4a36-bd2c-a7eb86f86d02\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.14}",
+      "timestamp": "2026-12-26T22:12:30.793264727Z"
+    },
+    {
+      "id": "05dd6ee2-4f03-4e72-9093-95f9c46ce815",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"6c616f00-78a9-4913-bfaf-24702b95d630\", \"method\": \"GET\", \"endpoint\": \"consultar_pedido\", \"status\": 200, \"duration_ms\": 0.17}",
+      "timestamp": "2026-12-26T22:12:31.328931779Z"
+    },
+    {
+      "id": "fe157d13-74cd-4612-a140-351e0ca9f25c",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"13fdea73-c206-4bb3-a770-a88143842fad\", \"method\": \"GET\", \"endpoint\": \"consultar_pedido\", \"status\": 200, \"duration_ms\": 0.19}",
+      "timestamp": "2026-12-26T22:12:34.16544118Z"
+    },
+    {
+      "id": "ed8e5abb-92c8-4f94-b287-8e9644c2ac4f",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"534d0b11-e8b6-421e-bfb0-56190b68566e\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.13}",
+      "timestamp": "2026-12-26T22:12:34.818404167Z"
+    },
+    {
+      "id": "2616b74a-434a-429e-9cbb-db0475d2c00d",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"931484f8-9c49-43f9-9f6d-8aee5cd811f6\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.17}",
+      "timestamp": "2026-12-26T22:12:35.791173941Z"
+    },
+    {
+      "id": "c9008854-9339-4186-9d38-03e5ce261319",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"c5d7bdef-9c26-4591-93cb-2c27eb7d88a6\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.2}",
+      "timestamp": "2026-12-26T22:12:40.790901736Z"
+    },
+    {
+      "id": "38ced055-3f81-4bd7-acc4-7fefcc763c17",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-dco3n656e07s739iqdhg"
+        },
+        {
+          "name": "instance",
+          "value": "srv-dco3n656e07s739iqdhg-xg6ft"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "{\"request_id\": \"c947152d-dcea-4948-9a78-78a400fa5bf3\", \"method\": \"GET\", \"endpoint\": \"salud\", \"status\": 200, \"duration_ms\": 0.12}",
+      "timestamp": "2026-12-26T22:12:45.790782822Z"
+    }
+  ],
+  "nextEndTime": "2026-12-26T22:12:04.762073642Z",
+  "nextStartTime": "2026-12-19T22:13:15.209047855Z"
+}

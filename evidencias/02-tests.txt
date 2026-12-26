@@ -1,0 +1,24 @@
+test_cabeceras_y_trazabilidad (test_app.AppTest.test_cabeceras_y_trazabilidad) ... {"request_id": "a7bcf58d-93c0-4781-a82f-e2fc1e9e423b", "method": "GET", "endpoint": "salud", "status": 200, "duration_ms": 0.75}
+{"request_id": "b607b2dc-ee7a-4118-800d-0b890ca4058b", "method": "GET", "endpoint": "salud", "status": 200, "duration_ms": 0.05}
+ok
+test_entrada_invalida (test_app.AppTest.test_entrada_invalida) ... {"request_id": "7ca6a4eb-8501-4773-89ed-9a210ce547ad", "method": "GET", "endpoint": "consultar_pedido", "status": 400, "duration_ms": 0.11}
+{"request_id": "e4558ad2-43f9-4b36-b4ca-a65ed1bd379d", "method": "GET", "endpoint": "consultar_pedido", "status": 400, "duration_ms": 0.05}
+{"request_id": "82bff1e8-888d-46e9-b5ff-b0f4fe59a228", "method": "GET", "endpoint": "consultar_pedido", "status": 400, "duration_ms": 0.04}
+{"request_id": "d0267fe3-ea03-473f-a7be-a46e2711d1bf", "method": "GET", "endpoint": "consultar_pedido", "status": 400, "duration_ms": 0.08}
+ok
+test_inexistente (test_app.AppTest.test_inexistente) ... {"request_id": "9fc852f2-8771-41c4-96b8-16f16557bb80", "method": "GET", "endpoint": "consultar_pedido", "status": 404, "duration_ms": 0.05}
+ok
+test_interfaz_y_salud (test_app.AppTest.test_interfaz_y_salud) ... {"request_id": "083dab3a-3a81-43bd-8205-3734f19f0d6a", "method": "GET", "endpoint": "inicio", "status": 200, "duration_ms": 3.23}
+{"request_id": "783b79df-ae5f-44db-8246-5dc764d42af9", "method": "GET", "endpoint": "salud", "status": 200, "duration_ms": 0.05}
+ok
+test_pedido_en_preparacion (test_app.AppTest.test_pedido_en_preparacion) ... {"request_id": "70702853-346d-4cc9-ab5c-b3a5913f8272", "method": "GET", "endpoint": "consultar_pedido", "status": 200, "duration_ms": 0.05}
+ok
+test_pedido_enviado (test_app.AppTest.test_pedido_enviado) ... {"request_id": "e3d2129e-20af-49b7-bc01-4c2994fd7bca", "method": "GET", "endpoint": "consultar_pedido", "status": 200, "duration_ms": 0.04}
+ok
+test_ruta_inexistente (test_app.AppTest.test_ruta_inexistente) ... {"request_id": "9f331a79-3f46-4dd8-a472-83355a8f80f1", "method": "GET", "endpoint": null, "status": 404, "duration_ms": 0.05}
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.021s
+
+OK

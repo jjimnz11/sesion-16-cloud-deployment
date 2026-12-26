@@ -1,0 +1,14 @@
+{
+  "id": "srv-dco3n656e07s739iqdhg",
+  "name": "sesion16-pedidos-jjimnz11",
+  "suspended": "suspended",
+  "suspenders": [
+    "user"
+  ],
+  "autoDeploy": "no",
+  "updatedAt": "2026-12-26T22:13:25.443124Z",
+  "plan": "free",
+  "region": "frankfurt",
+  "url": "https://sesion16-pedidos-jjimnz11.onrender.com",
+  "alcance": "Servicio creado para la sesión 16. No he modificado otros servicios de la cuenta."
+}

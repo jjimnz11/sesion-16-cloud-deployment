@@ -17,11 +17,15 @@ He elegido Render para realizar el despliegue. He preparado la configuración co
 | Compruebo el usuario sin privilegios | UID 10001 |
 | Compruebo la salud del contenedor | `healthy` |
 | Apago y elimino el contenedor local de prueba | Comprobado |
-| Publico la aplicación en Render | Pendiente |
-| Capturo la aplicación funcionando con su URL pública | Pendiente |
-| Verifico el apagado del servicio online | Pendiente |
+| Publico la aplicación en Render | Comprobado: despliegue `live` |
+| Capturo la aplicación funcionando con su URL pública | Captura guardada |
+| Verifico el apagado del servicio online | Comprobado: `suspended` |
 
-Todavía no doy por terminada la entrega: la comprobación local no sustituye al despliegue online.
+He completado la prueba local y el despliegue real. He comprobado seis rutas HTTPS y he consultado los dos pedidos desde el navegador. Después he suspendido el servicio para no dejar esta práctica encendida.
+
+La URL utilizada ha sido **https://sesion16-pedidos-jjimnz11.onrender.com**. La conservo como evidencia, pero he dejado la aplicación suspendida al finalizar.
+
+![Mi aplicación funcionando online con la URL visible](evidencias/07-app-online.jpg)
 
 ## Cómo ejecuto la aplicación
 
@@ -66,11 +70,13 @@ Con este script construyo la imagen para `linux/amd64`, ejecuto las pruebas y ar
 
 Los pedidos son públicos y ficticios. No he implementado autenticación ni almacenamiento persistente, por lo que no utilizaría esta versión con pedidos reales.
 
-## Cómo preparo el despliegue
+## Cómo he realizado el despliegue
 
 He incluido `render.yaml` con el entorno Docker, el plan gratuito, la región Frankfurt, la ruta de salud `/salud` y el puerto `10000`. Mantengo los despliegues automáticos desactivados para controlar cuándo se ejecuta la práctica.
 
-Para completar la comprobación online, publicaré el código, desplegaré el servicio y abriré su URL HTTPS. Consultaré un pedido y guardaré una captura en la que se vea el resultado y la dirección pública. Después suspenderé el servicio de esta práctica y comprobaré su estado para acreditar que no queda ejecutándose. Al suspenderlo, la URL dejará de servir la aplicación hasta que lo reanude.
+He desplegado el servicio `sesion16-pedidos-jjimnz11` en Render. He comprobado que alcanzaba el estado `live`, he abierto su URL HTTPS y he consultado los pedidos `1234` y `5678`. He guardado una captura con el resultado y la dirección pública. También he comprobado las respuestas de salud, los pedidos y los errores de validación.
+
+Después he suspendido el servicio y he vuelto a consultar su estado: Render devuelve `suspended`. He dejado los despliegues automáticos desactivados. La configuración se conserva para poder reanudarla, pero la aplicación no sigue ejecutándose ni atendiendo tráfico.
 
 ## Evidencias que he guardado
 
@@ -80,4 +86,14 @@ Para completar la comprobación online, publicaré el código, desplegaré el se
 - `evidencias/04-logs-contenedor.txt`: registros de funcionamiento y peticiones.
 - `evidencias/05-apagado-local.json`: estado detenido del contenedor local antes de eliminarlo.
 
-No he creado recursos en AWS para esta práctica. Las evidencias actuales acreditan únicamente las pruebas locales; todavía no he añadido la URL pública ni la confirmación de apagado online.
+- `evidencias/06-http-online.json`: seis comprobaciones HTTPS con sus respuestas e identificadores.
+- `evidencias/07-app-online.jpg`: captura de la app funcionando, con la URL visible.
+- `evidencias/08-despliegue-render.json`: despliegue finalizado con estado `live`.
+- `evidencias/09-logs-render.json`: registros reales del servicio online.
+- `evidencias/10-apagado-render.json`: estado `suspended`, plan gratuito y despliegues automáticos desactivados.
+
+## Confirmación final
+
+He detenido y eliminado el contenedor local y he suspendido el único servicio que he creado para esta práctica. No he creado recursos en AWS, bases de datos ni discos persistentes. He conservado el código, la imagen local y la configuración del servicio; ninguno de esos elementos conservados ejecuta la aplicación.
+
+He utilizado el plan `free`, confirmado en la configuración de Render. No he contratado recursos de pago. Mi comprobación de apagado se limita a esta práctica y no modifica otros servicios que ya existían en mi cuenta.

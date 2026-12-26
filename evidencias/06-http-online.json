@@ -1,0 +1,61 @@
+{
+  "fecha_utc": "2026-12-26T22:12:25Z",
+  "comprobaciones": [
+    {
+      "url": "https://sesion16-pedidos-jjimnz11.onrender.com/",
+      "http_status": 200,
+      "request_id": "0ee4d04b-183c-4ffa-b8e3-6e1a0bf985da",
+      "body": "Interfaz HTML recibida"
+    },
+    {
+      "url": "https://sesion16-pedidos-jjimnz11.onrender.com/salud",
+      "http_status": 200,
+      "request_id": "e2f40ef6-63ff-43e7-844c-c97f2d60abaa",
+      "body": {
+        "aplicacion": "Consulta de pedidos",
+        "estado": "ok",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "url": "https://sesion16-pedidos-jjimnz11.onrender.com/api/pedidos/1234",
+      "http_status": 200,
+      "request_id": "9532735b-52ba-4790-bf29-15b463ba9cee",
+      "body": {
+        "estado": "Enviado",
+        "importe_eur": 49.9,
+        "llegada": "Jueves",
+        "numero": "1234",
+        "transportista": "SEUR"
+      }
+    },
+    {
+      "url": "https://sesion16-pedidos-jjimnz11.onrender.com/api/pedidos/5678",
+      "http_status": 200,
+      "request_id": "d633726d-3515-42ad-8577-91639eb1b46d",
+      "body": {
+        "estado": "En preparación",
+        "importe_eur": 120.0,
+        "llegada": "La próxima semana",
+        "numero": "5678",
+        "transportista": "Pendiente"
+      }
+    },
+    {
+      "url": "https://sesion16-pedidos-jjimnz11.onrender.com/api/pedidos/9999",
+      "http_status": 404,
+      "request_id": "f0b686a6-2c51-4fa1-9d3e-a4f08c5f4b0b",
+      "body": {
+        "error": "No he encontrado ese pedido. Prueba con 1234 o 5678."
+      }
+    },
+    {
+      "url": "https://sesion16-pedidos-jjimnz11.onrender.com/api/pedidos/abc",
+      "http_status": 400,
+      "request_id": "14ebcd68-0077-42c9-9ad3-52b1018c8314",
+      "body": {
+        "error": "El número de pedido debe tener 4 cifras."
+      }
+    }
+  ]
+}

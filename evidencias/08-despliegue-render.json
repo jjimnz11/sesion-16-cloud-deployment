@@ -1,0 +1,14 @@
+{
+  "commit": {
+    "createdAt": "2026-12-26T22:11:20Z",
+    "id": "6bef81e0b16d5bacd074b950334af8f86697c98e",
+    "message": "Preparo aplicación de pedidos para despliegue Docker"
+  },
+  "createdAt": "2026-12-26T22:11:39.769421Z",
+  "finishedAt": "2026-12-26T22:12:16.434666Z",
+  "id": "dep-dco3n6t6e07s739iqf1g",
+  "startedAt": "2026-12-26T22:11:39.76653Z",
+  "status": "live",
+  "trigger": "manual",
+  "updatedAt": "2026-12-26T22:12:16.434945Z"
+}

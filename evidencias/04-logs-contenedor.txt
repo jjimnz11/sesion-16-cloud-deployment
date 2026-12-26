@@ -1,0 +1,15 @@
+[2026-12-26 22:09:45 +0000] [1] [INFO] Starting gunicorn 23.0.0
+[2026-12-26 22:09:45 +0000] [1] [INFO] Listening at: http://0.0.0.0:10000 (1)
+[2026-12-26 22:09:45 +0000] [1] [INFO] Using worker: gthread
+[2026-12-26 22:09:45 +0000] [7] [INFO] Booting worker with pid: 7
+[2026-12-26 22:09:45 +0000] [8] [INFO] Booting worker with pid: 8
+{"request_id": "ec01e9d9-1648-4be7-939c-e4a74a80362f", "method": "GET", "endpoint": "salud", "status": 200, "duration_ms": 1.27}
+{"request_id": "1b737016-439c-478e-9cc3-6864290a03d3", "method": "GET", "endpoint": "inicio", "status": 200, "duration_ms": 5.59}
+{"request_id": "08d72af3-9f4e-4c27-8ccc-08d852f7b7c3", "method": "GET", "endpoint": "salud", "status": 200, "duration_ms": 0.97}
+{"request_id": "6ab6a3a7-6fc4-4f80-b29b-3e55d916e9f1", "method": "GET", "endpoint": "consultar_pedido", "status": 200, "duration_ms": 0.14}
+{"request_id": "55b5f226-e7dd-4563-bdd8-19b3ff25db87", "method": "GET", "endpoint": "consultar_pedido", "status": 200, "duration_ms": 0.16}
+{"request_id": "b3201f74-cfc0-427f-ab4b-03d30197cdb0", "method": "GET", "endpoint": "consultar_pedido", "status": 404, "duration_ms": 0.08}
+{"request_id": "64387c88-23b2-4167-8d26-c8dad001dcd0", "method": "GET", "endpoint": "consultar_pedido", "status": 400, "duration_ms": 0.07}
+{"request_id": "edc7bb00-aaa7-4222-adf6-ea15ed4bd7c3", "method": "GET", "endpoint": "static", "status": 200, "duration_ms": 1.8}
+{"request_id": "15338d4a-051a-4821-b529-3887d306279a", "method": "GET", "endpoint": "static", "status": 200, "duration_ms": 0.23}
+{"request_id": "8c5fb991-06de-4277-856d-f4ea7a7f9dae", "method": "GET", "endpoint": "salud", "status": 200, "duration_ms": 0.13}
